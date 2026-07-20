@@ -28,17 +28,17 @@ Minha experiência reúne gestão e acompanhamento de projetos, melhoria de proc
 
 Solução de BI industrial que integra planejamento, execução real, disponibilidade, manutenção, equipes e alertas de qualidade.
 
-[Ver projeto](https://github.com/vieiraalvesnathan-cmd/calendario-fabril-dashboard-producao)
+[Ver projeto](https://github.com/nnathanvieira/calendario-fabril-dashboard-producao)
 
-[Explorar demonstração interativa](https://vieiraalvesnathan-cmd.github.io/calendario-fabril-dashboard-producao/demo/dashboard_demo.html)
+[Explorar demonstração interativa](https://nnathanvieira.github.io/calendario-fabril-dashboard-producao/demo/dashboard_demo.html)
 
 ### Dashboard Financeiro em Power BI
 
 Case analítico com receitas, despesas, metas, patrimônio e comparação entre previsto e realizado, publicado apenas com dados fictícios.
 
-[Ver projeto](https://github.com/vieiraalvesnathan-cmd/dashboard-financeiro-power-bi)
+[Ver projeto](https://github.com/nnathanvieira/dashboard-financeiro-power-bi)
 
-[Explorar demonstração interativa](https://vieiraalvesnathan-cmd.github.io/dashboard-financeiro-power-bi/demo/dashboard_demo.html)
+[Explorar demonstração interativa](https://nnathanvieira.github.io/dashboard-financeiro-power-bi/demo/dashboard_demo.html)
 
 ## Tecnologias
 
