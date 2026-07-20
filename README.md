@@ -32,7 +32,7 @@ Case analítico com receitas, despesas, metas, patrimônio e comparação entre 
 
 ## Tecnologias
 
-`Power BI` · `Power Query` · `DAX` · `Excel` · `VBA` · `SQL` · `HTML` · `CSS` · `JavaScript` · `Git`
+`Power BI` · `Power Query` · `DAX` · `Excel` · `VBA` · `HTML` · `CSS` · `JavaScript` · `Git`
 
 ## Princípios de trabalho
 
