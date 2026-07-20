@@ -1,20 +1,26 @@
 # Nathan Vieira
 
-## Analista de Dados e Business Intelligence
+## Engenheiro de Produção | Projetos, Processos, Dados e Transformação Digital
 
-Atuo na transformação de dados operacionais em informações claras para decisão, combinando **Power BI, Power Query, DAX, Excel/VBA e modelagem dimensional**.
+Atuo na conexão entre negócio, operação, engenharia, planejamento, qualidade e tecnologia, estruturando problemas e transformando dados e processos em soluções aplicáveis.
 
-Tenho interesse em oportunidades como **Analista de Dados, Analista de BI e Desenvolvedor Power BI**, especialmente em projetos ligados a operações, produção, indicadores de desempenho e automação de processos.
+Minha experiência reúne gestão e acompanhamento de projetos, melhoria de processos, levantamento de requisitos, indicadores, Business Intelligence, automação de rotinas e suporte à implantação de soluções.
+
+## Resultados
+
+- redução de **58%** no tempo de uma rotina de inventário;
+- consolidação de **10 relatórios** em um painel integrado;
+- contribuição para redução estimada de **30%** no custo de implantação de um novo produto.
 
 ## Competências
 
-- Power BI, Power Query M e DAX
-- modelagem dimensional e qualidade de dados
-- Excel avançado e automação com VBA
-- dashboards operacionais, financeiros e executivos
-- HTML, CSS e JavaScript para visuais personalizados
-- documentação de regras de negócio
-- análise de produção, capacidade, eficiência e manutenção
+- gestão e acompanhamento de projetos, cronogramas, riscos e planos de ação;
+- mapeamento de processos, análise de GAPs e melhoria contínua;
+- levantamento de requisitos, regras de negócio e critérios de aceite;
+- Power BI, Power Query M, DAX e modelagem dimensional;
+- Excel avançado, automação com VBA e qualidade de dados;
+- dashboards operacionais, financeiros e executivos;
+- análise de produção, capacidade, eficiência e manutenção.
 
 ## Projetos em destaque
 
@@ -24,11 +30,15 @@ Solução de BI industrial que integra planejamento, execução real, disponibil
 
 [Ver projeto](https://github.com/vieiraalvesnathan-cmd/calendario-fabril-dashboard-producao)
 
+[Explorar demonstração interativa](https://vieiraalvesnathan-cmd.github.io/calendario-fabril-dashboard-producao/demo/dashboard_demo.html)
+
 ### Dashboard Financeiro em Power BI
 
 Case analítico com receitas, despesas, metas, patrimônio e comparação entre previsto e realizado, publicado apenas com dados fictícios.
 
 [Ver projeto](https://github.com/vieiraalvesnathan-cmd/dashboard-financeiro-power-bi)
+
+[Explorar demonstração interativa](https://vieiraalvesnathan-cmd.github.io/dashboard-financeiro-power-bi/demo/dashboard_demo.html)
 
 ## Tecnologias
 
