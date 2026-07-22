@@ -24,13 +24,13 @@ Minha experiência reúne gestão e acompanhamento de projetos, melhoria de proc
 
 ## Projetos em destaque
 
-### Calendário Fabril e Dashboard de Produção
+### Gestão Operacional - Dashboard BI
 
 Solução de BI industrial que integra planejamento, execução real, disponibilidade, manutenção, equipes e alertas de qualidade.
 
-[Ver projeto](https://github.com/nnathanvieira/calendario-fabril-dashboard-producao)
+[Ver projeto](https://github.com/nnathanvieira/gestao-operacional-bi)
 
-[Explorar demonstração interativa](https://nnathanvieira.github.io/calendario-fabril-dashboard-producao/demo/dashboard_demo.html)
+[Explorar demonstração interativa](https://nnathanvieira.github.io/gestao-operacional-bi/demo/dashboard_demo.html)
 
 ### Dashboard Financeiro em Power BI
 
