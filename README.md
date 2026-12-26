@@ -1,39 +1,41 @@
-# Nathan Vieira
+[![Nathan Vieira · Engenharia de Produção · Transformação digital e melhoria contínua](https://raw.githubusercontent.com/nnathanvieira/nnathanvieira/main/assets/nathan-vieira.svg)](https://nnathanvieira.github.io/gestao-operacional-bi/portfolio/)
 
-**Engenheiro de Produção · Projetos, processos e dados**
+Sou **Nathan Vieira, engenheiro de produção**. Desenvolvo ferramentas para equipes de operação, qualidade e planejamento. Meu trabalho começa com uma pergunta de quem está no processo e termina quando a equipe consegue tomar uma decisão melhor.
 
-Desenvolvo ferramentas para quem precisa tomar decisões na operação. Meu trabalho começa no processo, passa pela análise dos dados e chega à rotina de quem vai usar a solução.
+**[Explorar o portfólio interativo →](https://nnathanvieira.github.io/gestao-operacional-bi/portfolio/)** · [Estudo de caso em qualidade](https://github.com/nnathanvieira/nnathanvieira/blob/main/projetos/gestao-da-qualidade.md)
 
-Atuo em gestão de projetos, planejamento, qualidade e transformação digital. Combino levantamento de requisitos, automação e Business Intelligence para tornar visíveis os desvios, os responsáveis e o resultado das ações.
+## Projetos
+
+| [![Central da Qualidade](https://raw.githubusercontent.com/nnathanvieira/nnathanvieira/main/assets/central-da-qualidade.svg)](https://github.com/nnathanvieira/nnathanvieira/tree/main/projetos/central-da-qualidade) | [![Meu Horizonte](https://raw.githubusercontent.com/nnathanvieira/nnathanvieira/main/assets/meu-horizonte.svg)](https://github.com/nnathanvieira/nnathanvieira/tree/main/projetos/meu-horizonte) |
+| :--- | :--- |
+| Quem ainda precisa corrigir o processo? | Como conferir o mês sem contar uma compra duas vezes? |
+| **[Abrir simulação ↗](https://nnathanvieira.github.io/gestao-operacional-bi/portfolio/central-da-qualidade/)** · [Ver projeto](https://github.com/nnathanvieira/nnathanvieira/tree/main/projetos/central-da-qualidade) | **[Abrir simulação ↗](https://nnathanvieira.github.io/gestao-operacional-bi/portfolio/meu-horizonte/)** · [Ver projeto](https://github.com/nnathanvieira/nnathanvieira/tree/main/projetos/meu-horizonte) |
+
+| [![Programa 5S](https://raw.githubusercontent.com/nnathanvieira/nnathanvieira/main/assets/programa-5s.svg)](https://github.com/nnathanvieira/nnathanvieira/tree/main/projetos/programa-5s) | [![Inteligência Logística](https://raw.githubusercontent.com/nnathanvieira/nnathanvieira/main/assets/inteligencia-logistica.svg)](https://github.com/nnathanvieira/nnathanvieira/tree/main/projetos/inteligencia-logistica) |
+| :--- | :--- |
+| A área deixou de inspecionar ou não estava prevista na escala? | Mais ocorrências significam mais viagens afetadas? |
+| **[Abrir simulação ↗](https://nnathanvieira.github.io/gestao-operacional-bi/portfolio/programa-5s/)** · [Ver projeto](https://github.com/nnathanvieira/nnathanvieira/tree/main/projetos/programa-5s) | **[Abrir simulação ↗](https://nnathanvieira.github.io/gestao-operacional-bi/portfolio/inteligencia-logistica/)** · [Ver projeto](https://github.com/nnathanvieira/nnathanvieira/tree/main/projetos/inteligencia-logistica) |
+
+| [![Gestão industrial](https://raw.githubusercontent.com/nnathanvieira/nnathanvieira/main/assets/gestao-operacional-bi.svg)](https://github.com/nnathanvieira/gestao-operacional-bi) | [![BI financeiro](https://raw.githubusercontent.com/nnathanvieira/nnathanvieira/main/assets/dashboard-financeiro-power-bi.svg)](https://github.com/nnathanvieira/dashboard-financeiro-power-bi) |
+| :--- | :--- |
+| A produção ficou abaixo do plano por falta de tempo disponível ou de eficiência? | Quais categorias explicam a diferença entre o previsto e o realizado? |
+| **[Abrir painel ↗](https://nnathanvieira.github.io/gestao-operacional-bi/demo/dashboard_demo.html)** · [Ver projeto](https://github.com/nnathanvieira/gestao-operacional-bi) | **[Abrir painel ↗](https://nnathanvieira.github.io/dashboard-financeiro-power-bi/demo/dashboard_demo.html)** · [Ver projeto](https://github.com/nnathanvieira/dashboard-financeiro-power-bi) |
+
+As quatro simulações e os dois painéis usam dados fictícios. Os exemplos foram preparados para demonstrar as decisões de cada projeto.
 
 ## Resultados de projetos anteriores
 
 | Inventário | Gestão da informação | Implantação de produto |
-| --- | --- | --- |
-| **58% menos tempo** em uma rotina de inventário | **10 relatórios** consolidados em um painel integrado | Contribuição para uma **redução estimada de 30%** no custo de implantação |
-
-## Projeto em destaque
-
-### [Gestão da qualidade operacional](https://github.com/nnathanvieira/nnathanvieira/blob/main/projetos/gestao-da-qualidade.md)
-
-Como acompanhar uma correção que depende de várias pessoas, sem perder de vista quem ainda precisa de apoio?
-
-Desenvolvi uma plataforma que conecta auditorias, planos de ação e indicadores. A liderança consulta prazos e envia evidências pelo celular. A equipe de qualidade analisa os retornos e a gestão acompanha as pendências por responsável.
-
-[Conheça as decisões do projeto e os critérios de avaliação →](https://github.com/nnathanvieira/nnathanvieira/blob/main/projetos/gestao-da-qualidade.md)
-
-## Projetos com demonstração interativa
-
-| Projeto | O que explorar | Acesso |
-| --- | --- | --- |
-| **Gestão operacional** | Comparação entre planejamento e execução, disponibilidade, manutenção, equipes e alertas de qualidade. | [Demonstração](https://nnathanvieira.github.io/gestao-operacional-bi/demo/dashboard_demo.html) · [Repositório](https://github.com/nnathanvieira/gestao-operacional-bi) |
-| **Análise financeira em Power BI** | Receitas, despesas, patrimônio, metas e comparação entre previsto e realizado com dados fictícios. | [Demonstração](https://nnathanvieira.github.io/dashboard-financeiro-power-bi/demo/dashboard_demo.html) · [Repositório](https://github.com/nnathanvieira/dashboard-financeiro-power-bi) |
+| :--- | :--- | :--- |
+| **58% menos tempo** em uma rotina de inventário | **10 relatórios** reunidos em um painel | Contribuí para uma **redução estimada de 30%** no custo de implantação |
 
 ## Como trabalho
 
-- **Projetos e processos** — mapeio a rotina com a equipe, defino requisitos e critérios de aceite e acompanho prazos, riscos e implantação.
-- **Dados e indicadores** — modelo as informações, confiro a qualidade dos dados e verifico se a comparação entre períodos evita dupla contagem.
-- **Automação e produto** — simplifico etapas repetitivas e testo a navegação com foco no uso diário, especialmente pelo celular.
+**Processos.** Acompanho a rotina com a equipe e identifico onde aparecem esperas, retrabalho ou perda de informação.
+
+**Dados.** Defino a unidade de análise antes de calcular o indicador. Por exemplo, uma viagem com três ocorrências entra uma vez no total de viagens afetadas.
+
+**Produto.** Testo o fluxo de quem registra e de quem decide. Acompanho os retornos para simplificar a próxima versão.
 
 **Ferramentas**  
-Power BI · Power Query M · DAX · Excel · VBA · Google Apps Script · Google Sheets · JavaScript · HTML · CSS · Git
+Power BI · DAX · Power Query · SQL · Excel · VBA · Apps Script · Google Sheets · AppSheet · JavaScript · HTML · CSS · Git
